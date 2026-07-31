@@ -6,6 +6,6 @@
     "build-css": "npx tailwindcss -i ./static/css/base.css -o ./static/css/output.css --watch"
   },
   "dependencies": {
-    "tailwindcss": "^3.4.1"
+    "tailwindcss": "^4.3.3"
   }
 } 
